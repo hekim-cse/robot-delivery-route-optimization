@@ -1,10 +1,10 @@
-# 모방학습 기반 로봇 배송 정책
+# 로봇 배송 경로 탐색 및 모방학습
 
 정확 탐색으로 생성한 최적 행동을 학습하는 다중 모델 배송 정책을 개발하고, BFS Oracle을 기준으로 미관측 격자 환경에서 성능을 검증한 프로젝트입니다.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black) ![XGBoost](https://img.shields.io/badge/XGBoost-0066B3?style=for-the-badge) ![LightGBM](https://img.shields.io/badge/LightGBM-64A853?style=for-the-badge) ![OR-Tools](https://img.shields.io/badge/OR--Tools-4285F4?style=for-the-badge)
 
-> 개인 프로젝트 | 탐색 알고리즘, 학습 데이터 구성, 모델링, 정책 설계 및 평가 전 과정 수행
+> Kaggle 개인 프로젝트 | 탐색 알고리즘, 학습 데이터 구성, 모델링, 정책 설계 및 평가 전 과정 수행
 
 ## 주요 결과
 
